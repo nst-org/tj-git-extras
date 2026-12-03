@@ -58,7 +58,7 @@
     <a href="#DESCRIPTION">DESCRIPTION</a>
     <a href="#EXAMPLE">EXAMPLE</a>
     <a href="#AUTHOR">AUTHOR</a>
-    <a href="#REPORTING-BUGS">REPORTING BUGS</a>
+    <a href="#REPORTING-BUGS">REPORTING-BUGS</a>
     <a href="#SEE-ALSO">SEE ALSO</a>
   </div>
 
@@ -110,6 +110,11 @@
 <p>If using multiple accounts, override the global value in the specific repo using <code>git config git-extras.github-personal-access-token &lt;other-acc-personal-access-token></code></p>
 
 <h2 id="EXAMPLE">EXAMPLE</h2>
+
+<p>  First configure your personal access token (for example via <code>GITHUB_TOKEN</code>). When you run <code>git fork</code>, it will prompt for your GitHub username and whether to configure remotes using SSH:</p>
+
+<pre><code>$ export GITHUB_TOKEN=&lt;your-personal-access-token&gt;
+</code></pre>
 
 <p>  Fork expect.js:</p>
 

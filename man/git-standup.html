@@ -168,6 +168,14 @@ Note that the <var>weekstart-weekend</var> must be specified, they don't have an
 a26d1f9 - add profile hook (69 minutes ago) &lt;spacewander&gt;
 </code></pre>
 
+<p>This shows commits from all contributors since yesterday (also useful when <code>git config user.name</code> is not set):</p>
+
+<pre><code>$ git standup -a all
+
+825c66a - fix header alignment (4 hours ago) &lt;Bob&gt;
+d3b8177 - add login form (6 hours ago) &lt;Alice&gt;
+</code></pre>
+
 <p>This shows the author's commits since last week:</p>
 
 <pre><code>$ git standup -a spacewander -d 7
